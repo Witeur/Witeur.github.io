@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enzo Bavigne · Étudiant en cybersécurité</title>
+    <meta name="description" content="Portfolio d'Enzo Bavigne, étudiant en cybersécurité à Epitech (La Réunion). Recherche un stage en cybersécurité du 4 avril au 31 juillet 2027." />
+    <meta property="og:title" content="Enzo Bavigne · Étudiant en cybersécurité" />
+    <meta property="og:description" content="Recherche un stage en cybersécurité du 4 avril au 31 juillet 2027. Projets, compétences et contact." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Police chargée sans bloquer l'affichage de la page -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+
+    <!-- Applique le thème avant l'affichage pour éviter un flash -->
+    <script>
+      (function () {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
