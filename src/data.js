@@ -64,12 +64,13 @@ export const projects = [
     tags: ['OSINT', 'OSINTracker'],
   },
   {
-    title: 'Exegol',
+    title: 'Exegol · 5 machines Boot2Root',
     category: 'cyber',
-    context: 'Projet Epitech',
+    context: 'Projet Epitech · pentest',
     description:
-      "Projet de cybersécurité réalisé avec Exegol, l'environnement de pentest conteneurisé.",
-    tags: ['Pentest', 'Exegol', 'Docker'],
+      "Attaque de 5 machines, de la reconnaissance à l'accès initial : injection SQL sur WordPress, injection de commandes, exécution de code à distance. Passage en root sur 3 d'entre elles grâce à des règles sudo mal configurées. 8 rapports rédigés, avec les corrections à appliquer.",
+    tags: ['Nmap', 'Gobuster', 'RCE', 'Privesc Linux', 'Rapports'],
+    repo: 'https://github.com/Witeur/exegol-writeups',
   },
   {
     title: 'Serveur perso',
@@ -93,10 +94,10 @@ export const projects = [
     title: 'Code Runners · hackathon Alvéoles 2026',
     category: 'hackathon',
     context: 'Hackathon · 2026',
-    // TODO : ajouter le défi choisi, ce que l'équipe a construit et ton rôle
     description:
-      "Hackathon d'une journée organisé par Alvéoles et Epitech La Réunion : partir d'une problématique concrète le matin, livrer un prototype fonctionnel et le présenter devant un jury quelques heures plus tard.",
-    tags: ['Hackathon', 'Prototype', 'Pitch'],
+      "Hackathon d'une journée organisé par Alvéoles et Epitech La Réunion. Notre défi : un assistant qui pilote une climatisation à partir de capteurs, avec une IA locale. J'ai développé une grande partie du tableau de bord : températures, énergie, occupants et journal des décisions.",
+    tags: ['Python', 'Streamlit', 'n8n', 'Ollama', 'Docker'],
+    repo: 'https://github.com/Lophi974/hackathon-defi-3-assistant-clim',
     link: 'https://fr.linkedin.com/posts/alveoles-scic_coderunners-alv%C3%A9oles-epitechr%C3%A9union-activity-7534149633627926528-gaao',
     linkLabel: 'Voir la publication LinkedIn',
   },
