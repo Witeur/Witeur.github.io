@@ -1,4 +1,5 @@
 // Tout le contenu du portfolio est ici : modifie ce fichier pour mettre à jour le site.
+import codeRunnersImg from './assets/projet-code-runners.webp'
 import {
   siPython, siJavascript, siOpenjdk, siPhp, siGnubash, siHtml5, siCss,
   siVuedotjs, siReact, siNodedotjs, siExpress, siFlask, siTailwindcss, siBootstrap, siJquery,
@@ -100,6 +101,7 @@ export const projects = [
     repo: 'https://github.com/Lophi974/hackathon-defi-3-assistant-clim',
     link: 'https://fr.linkedin.com/posts/alveoles-scic_coderunners-alv%C3%A9oles-epitechr%C3%A9union-activity-7534149633627926528-gaao',
     linkLabel: 'Voir la publication LinkedIn',
+    image: codeRunnersImg,
   },
   {
     title: 'Workflow IA',
