@@ -50,6 +50,15 @@ export const projects = [
     tags: ['Ollama', 'LLM', 'Prompt injection'],
   },
   {
+    title: 'Aegis · robustesse de filigranes IA',
+    category: 'cyber',
+    context: "Projet d'équipe · IA & sécurité",
+    description:
+      "Étude de la robustesse d'un filigrane d'images (watermarking). Ma partie : le pipeline d'évaluation et les métriques de qualité (PSNR, SSIM, LPIPS) pour mesurer si une attaque efface vraiment la marque sans dégrader l'image.",
+    tags: ['Python', 'PSNR', 'SSIM', 'LPIPS', 'Évaluation'],
+    repo: 'https://github.com/Witeur/aegis-writeup',
+  },
+  {
     title: 'SentinelX · supervision Wazuh',
     category: 'cyber',
     context: "Projet d'équipe · cyber & full-stack",
