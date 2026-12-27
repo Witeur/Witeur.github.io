@@ -1,4 +1,5 @@
 // Tout le contenu du portfolio est ici : modifie ce fichier pour mettre à jour le site.
+import geriaImg from './assets/projet-geria.webp'
 import codeRunnersImg from './assets/projet-code-runners.webp'
 import {
   siPython, siJavascript, siOpenjdk, siPhp, siGnubash, siHtml5, siCss,
@@ -88,6 +89,7 @@ export const projects = [
     description:
       "Jeu d'action en pixel art, vu du dessus, où le héros vieillit à chaque boss vaincu. Développé à 4 en Java avec libGDX, en temps limité. Je me suis occupé de la programmation des ennemis.",
     tags: ['Java', 'libGDX', 'Game jam'],
+    image: geriaImg,
     link: 'https://lighaak.itch.io/geria-thon',
     linkLabel: 'Voir sur itch.io',
   },
