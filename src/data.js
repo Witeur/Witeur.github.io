@@ -55,7 +55,8 @@ export const projects = [
     context: "Projet d'équipe · cyber & full-stack",
     description:
       "Mise en place de Wazuh pour la détection d'intrusions et écriture de règles d'alerte personnalisées.",
-    tags: ['Wazuh', 'ELK', 'SIEM', 'Full-stack'],
+    tags: ['Wazuh', 'MITRE ATT&CK', 'SIEM', 'Détection'],
+    repo: 'https://github.com/Witeur/sentinelx-writeup',
   },
   {
     title: 'Needle · enquête OSINT',
