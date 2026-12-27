@@ -1,7 +1,4 @@
 // Tout le contenu du portfolio est ici : modifie ce fichier pour mettre à jour le site.
-import yowlImg from './assets/projet-yowl.webp'
-import etodoImg from './assets/projet-etodo.webp'
-import tidataImg from './assets/projet-tidata.webp'
 import {
   siPython, siJavascript, siOpenjdk, siPhp, siGnubash, siHtml5, siCss,
   siVuedotjs, siReact, siNodedotjs, siExpress, siFlask, siTailwindcss, siBootstrap, siJquery,
@@ -83,31 +80,25 @@ export const projects = [
     tags: ['Debian', 'Nextcloud', 'SSH', 'Tailscale'],
   },
   {
-    title: 'Volcano Game Jam 2026',
+    title: 'GERIA-THON · Volcano Game Jam 2026',
     category: 'hackathon',
     context: 'Game jam · 2026',
-    description: 'Jeu vidéo développé à 4 en Java avec libGDX, en temps limité. Je me suis occupé de la programmation des ennemis.',
+    description:
+      "Jeu d'action en pixel art, vu du dessus, où le héros vieillit à chaque boss vaincu. Développé à 4 en Java avec libGDX, en temps limité. Je me suis occupé de la programmation des ennemis.",
     tags: ['Java', 'libGDX', 'Game jam'],
-    link: '', // TODO : lien itch.io du jeu
-    linkLabel: 'Jouer sur itch.io',
+    link: 'https://lighaak.itch.io/geria-thon',
+    linkLabel: 'Voir sur itch.io',
   },
   {
-    title: 'Hackathon Alvéoles 2026',
+    title: 'Code Runners · hackathon Alvéoles 2026',
     category: 'hackathon',
     context: 'Hackathon · 2026',
-    // TODO : une ligne sur ce que ton équipe a réalisé
-    description: 'Participation en équipe au hackathon Alvéoles 2026.',
-    tags: ['Hackathon', 'Travail en équipe'],
-  },
-  {
-    title: 'Ti Data',
-    category: 'hackathon',
-    context: 'Hackathon',
+    // TODO : ajouter le défi choisi, ce que l'équipe a construit et ton rôle
     description:
-      "Site web qui met en avant des informations locales de La Réunion rarement valorisées.",
-    tags: ['Web', 'Product design'],
-    image: tidataImg,
-    repo: 'https://github.com/Witeur/Product-Design-Hackathon',
+      "Hackathon d'une journée organisé par Alvéoles et Epitech La Réunion : partir d'une problématique concrète le matin, livrer un prototype fonctionnel et le présenter devant un jury quelques heures plus tard.",
+    tags: ['Hackathon', 'Prototype', 'Pitch'],
+    link: 'https://fr.linkedin.com/posts/alveoles-scic_coderunners-alv%C3%A9oles-epitechr%C3%A9union-activity-7534149633627926528-gaao',
+    linkLabel: 'Voir la publication LinkedIn',
   },
   {
     title: 'Workflow IA',
@@ -124,26 +115,6 @@ export const projects = [
       "Plateforme d'offres d'emploi : import des offres via API, routes et connexion.",
     tags: ['Node.js', 'Express', 'PostgreSQL'],
     repo: 'https://github.com/Witeur/Job-Aggregator',
-  },
-  {
-    title: 'E-Todo',
-    category: 'dev',
-    context: 'Projet Epitech',
-    description:
-      'Application web de gestion de tâches, conteneurisée et déployée avec Docker.',
-    tags: ['Web', 'Docker'],
-    image: etodoImg,
-    download: '/e-Todo.zip',
-  },
-  {
-    title: 'Yowl',
-    category: 'dev',
-    context: 'Projet Epitech',
-    description:
-      "Documentation et analyse de marché pour adapter un réseau social aux besoins de ses utilisateurs.",
-    tags: ['Analyse', 'Documentation'],
-    image: yowlImg,
-    repo: 'https://github.com/Witeur/YOWL',
   },
 ]
 
