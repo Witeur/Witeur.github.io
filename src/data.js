@@ -64,7 +64,8 @@ export const projects = [
     context: 'Cybersécurité',
     description:
       "Enquête en sources ouvertes (OSINT) : collecte, recoupement et cartographie des informations avec OSINTracker.",
-    tags: ['OSINT', 'OSINTracker'],
+    tags: ['OSINT', 'Sherlock', 'exiftool', 'OSINTracker'],
+    repo: 'https://github.com/Witeur/needle-writeup',
   },
   {
     title: 'Exegol · 5 machines Boot2Root',
